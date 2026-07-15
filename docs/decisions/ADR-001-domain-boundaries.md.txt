@@ -1,0 +1,114 @@
+# ADR-001: Domain Boundaries and Initial Project Structure
+
+## Status
+
+Accepted
+
+---
+
+## Date
+
+2026-07-14
+
+---
+
+## Context
+
+PulseDesk is an enterprise-grade Incident & Service Management platform that will be developed using a microservices architecture.
+
+Before implementing any service, it is important to identify the core business domains. Service boundaries should be based on business capabilities rather than technical layers.
+
+---
+
+## Decision
+
+The application will initially consist of the following business domains:
+
+1. Identity Domain
+   - User authentication
+   - Authorization
+   - JWT
+   - Role management
+
+2. User Domain
+   - User profile
+   - Department
+   - Team information
+
+3. Ticket Domain
+   - Ticket creation
+   - Assignment
+   - Status management
+   - Priority management
+   - SLA tracking
+
+4. Communication Domain
+   - Chat
+   - Comments
+   - Attachments
+
+5. Notification Domain
+   - Email notifications
+   - In-app notifications
+
+6. Analytics Domain
+   - Dashboards
+   - Reports
+   - Performance metrics
+
+The Ticket domain has been selected as the core business domain because it represents the primary functionality of the platform.
+
+---
+
+## Initial Ticket Status
+
+- OPEN
+- ASSIGNED
+- IN_PROGRESS
+- WAITING_FOR_CUSTOMER
+- RESOLVED
+- CLOSED
+- REOPENED
+
+---
+
+## Initial Ticket Priority
+
+- LOW
+- MEDIUM
+- HIGH
+- CRITICAL
+
+---
+
+## Initial Ticket Categories
+
+- LOGIN
+- PAYMENT
+- NETWORK
+- SOFTWARE
+- HARDWARE
+- ACCESS_REQUEST
+- BUG
+- FEATURE_REQUEST
+- OTHER
+
+---
+
+## Consequences
+
+Advantages:
+
+- Clear separation of responsibilities
+- Independent scalability
+- Easier maintenance
+- Easier testing
+- Supports future event-driven architecture
+
+Trade-offs:
+
+- Increased operational complexity
+- Inter-service communication
+- Distributed transactions
+
+These trade-offs will be addressed in later project phases using Spring Cloud, Kafka, Redis, and other supporting technologies.

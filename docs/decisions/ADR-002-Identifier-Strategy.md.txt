@@ -1,0 +1,14 @@
+Decision: Use UUID as the primary key for all entities.
+
+Reasoning:
+
+Globally unique identifiers.
+Better suited for distributed systems.
+Reduces ID enumeration risks.
+Simplifies event-driven communication.
+
+Trade-offs:
+
+Larger storage footprint.
+Bigger indexes.
+Slightly lower index performance compared to BIGINT.
