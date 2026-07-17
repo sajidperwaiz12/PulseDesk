@@ -1,0 +1,8 @@
+Decision: Use Instant for all persisted audit timestamps (createdAt, updatedAt) and event timestamps.
+
+Reasoning:
+
+Timezone-independent representation.
+Consistent across distributed services.
+Better suited for Kafka events, logs, and auditing.
+Easier to correlate events across microservices.

@@ -1,0 +1,14 @@
+Decision
+
+Use Feature-based Package Structure
+
+Status
+
+✅ Accepted
+
+Reasoning
+Groups code by business capability rather than technical layer.
+Easier to scale as features grow.
+Better ownership of code.
+Reduces package hopping.
+Common in medium-to-large Spring Boot projects.

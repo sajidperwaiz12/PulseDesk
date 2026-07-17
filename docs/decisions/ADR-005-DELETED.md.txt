@@ -1,0 +1,10 @@
+Decision:
+Use soft delete by introducing DELETED as an AccountStatus.
+
+Reasoning:
+
+Preserve audit history.
+Allow account recovery within a retention period.
+Avoid accidental data loss.
+Prevent broken relationships with other entities.
+Keep the design simple for the current phase.
