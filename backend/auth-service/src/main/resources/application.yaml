@@ -17,3 +17,10 @@ spring:
 
   flyway:
     enabled: true
+
+security:
+  jwt:
+    secret: ThisIsAVeryLongDevelopmentSecretKeyForJwtSigning123456789
+    issuer: pulsedesk-auth-service
+    access-token-expiration: 15m
+    refresh-token-expiration: 30d

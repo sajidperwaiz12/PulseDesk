@@ -5,5 +5,5 @@ public enum AccountStatus {
     ACTIVE,
     LOCKED,
     DISABLED,
-    DELETED
+    DELETED,
 }
